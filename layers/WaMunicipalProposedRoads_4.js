@@ -1,0 +1,1 @@
+var json_WaMunicipalProposedRoads_4 = {"type":"FeatureCollection","name":"WaMunicipalProposedRoads_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"name":"Bypass","type":"proposed"},"geometry":{"type":"MultiLineString","coordinates":[[[-2.58,10.08],[-2.42,10.08]]]}}]}
